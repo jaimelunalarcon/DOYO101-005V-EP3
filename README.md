@@ -1,5 +1,8 @@
 # DOYO101 — EP3: Observabilidad de microservicios con Istio, Kiali y CloudWatch
 
+
+> **Nota EFT:** la entrega unificada del examen transversal (CI/CD + EKS/Istio/Kiali/CloudWatch + Docker Hub) está en el release **2.0** del repositorio [jaimelunalarcon/DOYO101-005V](https://github.com/jaimelunalarcon/DOYO101-005V) (tag [`v2.0.0`](https://github.com/jaimelunalarcon/DOYO101-005V/releases/tag/v2.0.0)).
+
 **Asignatura:** DOY0101 Ingeniería DevOps · **Evaluación Parcial N°3** 
 
 Despliegue de la **Tienda de Alimentos para Perritos** (cuatro microservicios) en un clúster **Amazon EKS**, con malla de servicios **Istio**, visualización de tráfico en **Kiali + Prometheus** y observabilidad de infraestructura con **AWS CloudWatch** (Container Insights y logs).
